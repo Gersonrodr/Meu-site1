@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Hack em andamento...</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+      color: #00FF00;
+      font-family: monospace;
+      font-size: 14px;
+      overflow: hidden;
+    }
+    #terminal {
+      padding: 20px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <div id="terminal"></div>
+
+  <script>
+    const terminal = document.getElementById("terminal");
+    const comandos = [
+      "Conectando ao servidor remoto...",
+      "Autenticando...",
+      "Acesso concedido.",
+      "Listando arquivos confidenciais...",
+      "Extraindo dados...",
+      "Enviando para servidor oculto...",
+      "Injetando script...",
+      "Sistema comprometido.",
+      "Localização rastreada.",
+      "Ativando protocolo de destruição...",
+      "😱 ALERTA: Hack detectado!",
+    ];
+
+    let i = 0;
+    const intervalo = setInterval(() => {
+      if (i < comandos.length) {
+        terminal.innerText += comandos[i] + "\n";
+        i++;
+      } else {
+        clearInterval(intervalo);
+        setTimeout(() => {
+          document.body.innerHTML = `
+            <div style="color: white; text-align: center; padding-top: 100px;">
+              <h1>😆 Pegadinha do Gerson!</h1>
+              <p>Seu sistema está seguro. Era só uma simulação!</p>
+              <p>Compartilha com os amigos e vê quem entra em pânico 😂</p>
+            </div>
+          `;
+        }, 3000);
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
